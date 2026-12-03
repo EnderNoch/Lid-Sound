@@ -89,7 +89,7 @@ The lid speed measurement in `Sources/Sensor.swift` follows
 Apache License 2.0.
 
 Made by [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · part of
-[Atypical Maker Mac Apps](https://github.com/EnderNoch/Atypical-Maker-Mac-Apps).
+[Mac Apps](https://github.com/EnderNoch/Mac-Apps).
 
 ---
 
