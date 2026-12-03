@@ -95,6 +95,8 @@ Made by [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · part of
 
 ## Po polsku
 
+*[In English above.](#user-content-lid-sound)*
+
 Klapa MacBooka skrzypi jak stare drzwi, piszczy jak suchy zawias albo wydaje dowolny dźwięk,
 jaki jej dasz. Dźwięk klapy siedzi na pasku menu i czyta czujnik kąta klapy wbudowany
 w nowsze MacBooki. Gdy klapa się rusza, wybrany dźwięk gra w pętli. Najgłośniej gra przy
