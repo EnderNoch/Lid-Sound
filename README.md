@@ -169,3 +169,15 @@ trzaska wtedy powoli, a szybka terkocze, jak prawdziwy zawias.
   w Ustawieniach → Ogólne → Rzeczy otwierane podczas logowania i już tak zostanie.
 - **Czujnik nie jest publicznym API.** Apple go nie opisuje, więc przyszły macOS może go
   zmienić. Sposób odczytu znalazł [Sam Henri Gold](https://github.com/samhenrigold/LidAngleSensor).
+
+### Licencja
+
+Wszelkie prawa zastrzeżone, zobacz [LICENSE](LICENSE). Możesz pobrać gotową aplikację i używać jej
+na własnym komputerze. To nie jest open source: kopiowanie kodu, rozpowszechnianie go inaczej niż
+linkiem do tego repozytorium, zmienianie go i trenowanie na nim modeli AI wymagają pisemnej zgody
+autora. Pomiar prędkości klapy w `Sources/Sensor.swift` jest oparty na
+[LidAngleSensor](https://github.com/samhenrigold/LidAngleSensor) Sama Henri Golda, na licencji
+Apache License 2.0.
+
+Zrobił [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · część
+[Mac Apps](https://github.com/EnderNoch/Mac-Apps).
